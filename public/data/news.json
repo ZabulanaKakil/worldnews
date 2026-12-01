@@ -1,55 +1,483 @@
 {
-  "generatedAt": "2026-11-30T21:09:22.200Z",
+  "generatedAt": "2026-12-01T10:36:53.928Z",
   "articles": [
     {
-      "id": "816668e6686a40c7",
-      "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
-      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "war_conflict",
+      "id": "1c22e6d8018b6dcb",
+      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world_politics",
+      "region": "europe",
+      "publishedAt": "2026-12-01T10:31:00.000Z",
+      "summary": "The 75-year-old, who managed the band for 35 years, died in London on Monday."
+    },
+    {
+      "id": "18da235ac9cf7372",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Tech Review",
+      "category": "ai_innovation",
       "region": "global",
-      "publishedAt": "2026-11-30T20:51:35.000Z",
-      "summary": "Georgetown academic is subject of several legal challenges, as the Trump administration seeks to deport him."
+      "publishedAt": "2026-12-01T10:25:16.000Z",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who…"
     },
     {
-      "id": "df5191797b31ca88",
-      "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
-      "url": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "war_conflict",
-      "region": "africa",
-      "publishedAt": "2026-11-30T20:38:40.000Z",
-      "summary": "Ol Pejeta conservancy says CEO Justin Heath will step down from his role as investigation continues."
-    },
-    {
-      "id": "5e3a310b54d3f3cd",
-      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "source": "The Verge",
-      "category": "economy_business",
-      "region": "global",
-      "publishedAt": "2026-11-30T20:38:00.000Z",
-      "summary": "MSI’s Stealth 16 is a MacBook Pro-like gaming laptop, on sale right now with an RTX 5070 Ti GPU. | Photo: Antonio G. Di Benedetto / The Verge Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand"
-    },
-    {
-      "id": "4113c2e2555a9222",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "source": "The Verge",
-      "category": "cybersecurity",
-      "region": "global",
-      "publishedAt": "2026-11-30T20:32:52.000Z",
-      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid. \"We have no evidence of improper access to our "
-    },
-    {
-      "id": "9a3b60d670409ff7",
-      "title": "Get into vinyl for less with these Cyber Monday deals",
-      "url": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
-      "source": "The Verge",
+      "id": "909b28620b1fdd65",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
       "category": "technology",
       "region": "global",
-      "publishedAt": "2026-11-30T20:30:00.000Z",
-      "summary": "The Audio-Technica LP120XUSB is perfect for someone ready to jump in to vinyl with a midrange turntable. | Image: Audio-Technica Listening to records is a hands-on experience, and the deals on Cyber Monday make it a great time to start your vinyl journey. Sure, many audiophiles will espouse on how much better analog is than digital — while conveniently forgetting that almost every record release now and for a few dec"
+      "publishedAt": "2026-12-01T10:22:28.000Z",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise."
+    },
+    {
+      "id": "903982306fcf0a8c",
+      "title": "HIV infections rise in several countries as prevention funding falls",
+      "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "war_conflict",
+      "region": "global",
+      "publishedAt": "2026-12-01T10:17:13.000Z",
+      "summary": "December 1 marks World AIDS Day, as nearly 41 million around the world still live with HIV."
+    },
+    {
+      "id": "7a7655443ec71cb3",
+      "title": "Myanmar: Humanitarian Needs and Response Plan (HNRP) 2026 – Funding Status (As of 30 November 2026)",
+      "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-needs-and-response-plan-hnrp-2026-funding-status-30-november-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "global",
+      "publishedAt": "2026-12-01T10:13:31.000Z",
+      "summary": "Country: Myanmar Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+      "image": "https://reliefweb.int/attachments/0d0ce28f-03a2-4fd3-bbdb-73b0707c80d7/MMR_2026_HNRP_funding_status_30_November_2026.pdf"
+    },
+    {
+      "id": "bee5a67f67f832a6",
+      "title": "Why is Estonia closing all border crossings with Russia?",
+      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "war_conflict",
+      "region": "europe",
+      "publishedAt": "2026-12-01T10:03:04.000Z",
+      "summary": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn."
+    },
+    {
+      "id": "51290c2b43de095d",
+      "title": "Yemen: Humanitarian Response Snapshot - September 2026",
+      "url": "https://reliefweb.int/report/yemen/yemen-humanitarian-response-snapshot-september-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T10:02:24.000Z",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "image": "https://reliefweb.int/attachments/ebff1c45-eda1-457b-97e3-660192f7093f/202609_Yem_Humanitarian_Response_Snapshot.pdf"
+    },
+    {
+      "id": "975e426bc6b9fae7",
+      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "source": "The Verge",
+      "category": "creativity_arts",
+      "region": "europe",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. The curvy Kulturell speaker can look like an inverted question mark or an arching wave depending on how you position it, but like any sculptu"
+    },
+    {
+      "id": "c5b5afc6b4ea67b2",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "war_conflict",
+      "region": "global",
+      "publishedAt": "2026-12-01T09:58:55.000Z",
+      "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers."
+    },
+    {
+      "id": "2cd79e3f993f4a6d",
+      "title": "Yemen: Organizations’ Presence - September 2026",
+      "url": "https://reliefweb.int/report/yemen/yemen-organizations-presence-september-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:54:57.000Z",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "image": "https://reliefweb.int/attachments/bc33062c-5e35-4e21-8e8e-feb8599c5f85/202609_Yem_Humanitarian_Presence_En.pdf"
+    },
+    {
+      "id": "282c53d6132e1239",
+      "title": "Palestine solidarity on display in Turkish football",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "sports",
+      "region": "global",
+      "publishedAt": "2026-12-01T09:54:24.000Z",
+      "summary": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul."
+    },
+    {
+      "id": "19783a5f65cfe950",
+      "title": "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "economy_business",
+      "region": "global",
+      "publishedAt": "2026-12-01T09:53:11.000Z",
+      "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system."
+    },
+    {
+      "id": "792894f10e677003",
+      "title": "Yemen: Ta'iz Governorate Humanitarian Presence (4Ws) September 2026",
+      "url": "https://reliefweb.int/report/yemen/yemen-taiz-governorate-humanitarian-presence-4ws-september-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:52:04.000Z",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "image": "https://reliefweb.int/attachments/f6cae2c0-fefb-4f89-813e-51a9cfc606d8/Ta_iz_Governorate_Humanitarian_Presence_September_2026_EN.pdf"
+    },
+    {
+      "id": "f19b0daa849ac384",
+      "title": "Yemen: Socotra Governorate Humanitarian Presence (4Ws) September 2026",
+      "url": "https://reliefweb.int/report/yemen/yemen-socotra-governorate-humanitarian-presence-4ws-september-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:50:53.000Z",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "image": "https://reliefweb.int/attachments/88db4abd-7553-420c-9e6d-917a1834871a/Socotra_Governorate_Humanitarian_Presence_September_2026_EN.pdf"
+    },
+    {
+      "id": "67910f16fe87933d",
+      "title": "Yemen: Shabwah Governorate Humanitarian Presence (4Ws) September 2026",
+      "url": "https://reliefweb.int/report/yemen/yemen-shabwah-governorate-humanitarian-presence-4ws-september-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:49:36.000Z",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "image": "https://reliefweb.int/attachments/1e06cfc2-7daa-4944-89a9-54678e9bb727/Shabwah_Governorate_Humanitarian_Presence_September_2026_EN.pdf"
+    },
+    {
+      "id": "41ec8e98c111c671",
+      "title": "Yemen: Sana'a Governorate Humanitarian Presence (4Ws) September 2026",
+      "url": "https://reliefweb.int/report/yemen/yemen-sanaa-governorate-humanitarian-presence-4ws-september-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:48:16.000Z",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "image": "https://reliefweb.int/attachments/e4afab27-affd-4bef-ae3f-20bedbd6096d/Sana_a_Governorate_Humanitarian_Presence_September_2026_EN.pdf"
+    },
+    {
+      "id": "47d5594a981a25a5",
+      "title": "Yemen: Sana'a City Governorate Humanitarian Presence (4Ws) September 2026",
+      "url": "https://reliefweb.int/report/yemen/yemen-sanaa-city-governorate-humanitarian-presence-4ws-september-2026",
+      "source": "ReliefWeb",
+      "category": "disasters",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:46:41.000Z",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "image": "https://reliefweb.int/attachments/85200170-e6db-4099-a194-adde69d4a7f0/Sana_a_City_Governorate_Humanitarian_Presence_September_2026_EN.pdf"
+    },
+    {
+      "id": "b1da961edd47d261",
+      "title": "Israeli settlers target churches in attacks on Palestinian villages",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "economy_business",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:43:10.000Z",
+      "summary": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank."
+    },
+    {
+      "id": "fc65ee05899163fa",
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "economy_business",
+      "region": "global",
+      "publishedAt": "2026-12-01T09:37:26.000Z",
+      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines."
+    },
+    {
+      "id": "90911019f9932bac",
+      "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+      "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "technology",
+      "region": "global",
+      "publishedAt": "2026-12-01T09:31:36.000Z",
+      "summary": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm's technology."
+    },
+    {
+      "id": "1792833cc5627d6a",
+      "title": "Man City's 115 charges and the growing concerns of their players",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "region": "global",
+      "publishedAt": "2026-12-01T09:20:30.000Z",
+      "summary": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's 115 charges."
+    },
+    {
+      "id": "510b8890ce04eae4",
+      "title": "UN investigation says Israel likely committed war crimes in Lebanon",
+      "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "war_conflict",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T09:17:30.000Z",
+      "summary": "Lebanon says Israeli attacks since March have killed more than 4,300 people."
+    },
+    {
+      "id": "81892497fe849091",
+      "title": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
+      "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "sports",
+      "region": "asia_pacific",
+      "publishedAt": "2026-12-01T09:01:08.000Z",
+      "summary": "'Their opinions don't hold any value' and 'neither have they anything to offer to Indian cricket', Gautam Gambhir said."
+    },
+    {
+      "id": "45843603735ef9ff",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "technology",
+      "region": "global",
+      "publishedAt": "2026-12-01T08:40:34.000Z",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security."
+    },
+    {
+      "id": "134dd68fbc1fe7ef",
+      "title": "President Calls for United Resistance to Protect National Existence",
+      "url": "https://www.bd24live.com/president-calls-for-united-resistance-to-protect-national-existence/",
+      "source": "BD24Live",
+      "category": "creativity_arts",
+      "region": "bangladesh",
+      "publishedAt": "2026-12-01T08:30:12.000Z",
+      "summary": "President Mirza Fakhrul Islam Alamgir has called upon everyone, irrespective of party affiliation or opinion, to build a united resistance to protect the country’s existence and sovereignty. He stated that… The post President Calls for United Resistance to Protect National Existence appeared first on Bangla Online News Portal."
+    },
+    {
+      "id": "3977acd3428cc47d",
+      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science & Environment",
+      "category": "creativity_arts",
+      "region": "global",
+      "publishedAt": "2026-12-01T08:15:53.000Z",
+      "summary": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding."
+    },
+    {
+      "id": "4920e10cacfce9f7",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world_politics",
+      "region": "asia_pacific",
+      "publishedAt": "2026-12-01T07:59:30.000Z",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump."
+    },
+    {
+      "id": "c9614072c23321da",
+      "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "war_conflict",
+      "region": "global",
+      "publishedAt": "2026-12-01T07:53:19.000Z",
+      "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea."
+    },
+    {
+      "id": "da77e33f7e0dc649",
+      "title": "UN report shows global human development progress has been derailed",
+      "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "war_conflict",
+      "region": "global",
+      "publishedAt": "2026-12-01T07:38:13.000Z",
+      "summary": "The UN says development progress is fragile and uneven, as countries struggle to recover from compounding crises"
+    },
+    {
+      "id": "f4f576f157f0f9c6",
+      "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T07:35:39.000Z",
+      "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix."
+    },
+    {
+      "id": "f504c152a5ee8abe",
+      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world_politics",
+      "region": "asia_pacific",
+      "publishedAt": "2026-12-01T07:33:52.000Z",
+      "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo."
+    },
+    {
+      "id": "ae3a23ca9ddd4a42",
+      "title": "Tactics or gamesmanship - the debate on snooker's pace of play",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/c60evxdnry3xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-01T07:26:05.000Z",
+      "summary": "The perceived issue of slow play has returned to the fore at the UK Championship - is it a problem and what can be done about it?"
+    },
+    {
+      "id": "f05cc9a1023c22d2",
+      "title": "'I have team-mates whose families are on the front line'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-01T07:20:44.000Z",
+      "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country."
+    },
+    {
+      "id": "847ea34f41944571",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "region": "europe",
+      "publishedAt": "2026-12-01T07:00:00.000Z",
+      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]"
+    },
+    {
+      "id": "8e074e99637d3cdd",
+      "title": "After yet more VAR controversy - is a challenge system the answer?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "region": "global",
+      "publishedAt": "2026-12-01T06:47:55.000Z",
+      "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?"
+    },
+    {
+      "id": "16dbe9ce866fd507",
+      "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+      "source": "The Guardian World",
+      "category": "diplomacy",
+      "region": "asia_pacific",
+      "publishedAt": "2026-12-01T06:46:14.000Z",
+      "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with Kim to hold talks with Xi Jinping on ‘issues of common concern’ The North Korean leader, Kim Jong-un, arrived in Beijing on Tuesday on a surprise trip that reflects his deepening relationship with China. Kim arrived on his bulletproof train at around 2pm local time, having departed Pyongyang on Monday evening. An image released by North Korea’s offic"
+    },
+    {
+      "id": "cbdf37c06d8c2053",
+      "title": "An Iran-US deal is still possible",
+      "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "war_conflict",
+      "region": "middle_east",
+      "publishedAt": "2026-12-01T06:44:31.000Z",
+      "summary": "But it needs concerted international effort and persuasion to materialise."
+    },
+    {
+      "id": "055465f740009554",
+      "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world_politics",
+      "region": "asia_pacific",
+      "publishedAt": "2026-12-01T06:41:45.000Z",
+      "summary": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman."
+    },
+    {
+      "id": "6a280e5af7aae49b",
+      "title": "Rise of Fascism Will Never Be Tolerated in the Country: Prime Minister",
+      "url": "https://www.bd24live.com/rise-of-fascism-will-never-be-tolerated-in-the-country-prime-minister/",
+      "source": "BD24Live",
+      "category": "war_conflict",
+      "region": "bangladesh",
+      "publishedAt": "2026-12-01T06:10:17.000Z",
+      "summary": "Prime Minister Tarique Rahman has issued a strong warning, stating that the rise of fascism will never again be tolerated in the country. He declared that Bangladesh would never be… The post Rise of Fascism Will Never Be Tolerated in the Country: Prime Minister appeared first on Bangla Online News Portal."
+    },
+    {
+      "id": "ab84dc2b3da0ae94",
+      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "source": "The Verge",
+      "category": "technology",
+      "region": "americas",
+      "publishedAt": "2026-12-01T06:08:37.000Z",
+      "summary": "During Cyber Monday, you can get the award-winning Sony Bravia 8 II OLED for over 30 percent off. | Photo by John Higgins / The Verge Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time come for y"
+    },
+    {
+      "id": "7c69b83e93f1f8b0",
+      "title": "The best last-minute deals to grab for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "category": "technology",
+      "region": "americas",
+      "publishedAt": "2026-12-01T06:00:00.000Z",
+      "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber Monday 2026. Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deal"
+    },
+    {
+      "id": "1e446abcd0d4e88c",
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "source": "The Guardian World",
+      "category": "cybersecurity",
+      "region": "americas",
+      "publishedAt": "2026-12-01T03:19:08.000Z",
+      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected "
+    },
+    {
+      "id": "46cb6efd5a32df98",
+      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "sports",
+      "region": "global",
+      "publishedAt": "2026-12-01T03:12:56.000Z",
+      "summary": "The Bose QuietComfort Gen 2 in eye-catching rosewood mauve. | Photo: John Higgins / The Verge Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best Buy), green (Amazon, Best Buy), and brown (Amazon, "
+    },
+    {
+      "id": "48a63c9b70540e2d",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "weather_climate",
+      "region": "global",
+      "publishedAt": "2026-12-01T02:05:08.000Z",
+      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves."
+    },
+    {
+      "id": "950c55b8e31d7c48",
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "creativity_arts",
+      "region": "global",
+      "publishedAt": "2026-12-01T00:57:54.000Z",
+      "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean."
+    },
+    {
+      "id": "fea6c728bd0ec9f7",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world_politics",
+      "region": "europe",
+      "publishedAt": "2026-11-30T22:03:24.000Z",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns."
+    },
+    {
+      "id": "f02c3d11f141dd72",
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "source": "The Guardian World",
+      "category": "economy_business",
+      "region": "americas",
+      "publishedAt": "2026-11-30T21:23:57.000Z",
+      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint"
     },
     {
       "id": "272da8428e299597",
@@ -72,14 +500,14 @@
       "summary": "Opposition leader sets out blueprint for her country’s future after returning from exile Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched her blueprint for the country’s future. Nearly 8 million people – about a quarter of the population – have abandoned Venezuela over the past decade because of its economic collapse and slide into authorit"
     },
     {
-      "id": "1e4b9c9b95e78d03",
-      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "war_conflict",
-      "region": "europe",
-      "publishedAt": "2026-11-30T19:50:30.000Z",
-      "summary": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia."
+      "id": "4a1504ec06311301",
+      "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+      "source": "The Guardian Environment",
+      "category": "environment",
+      "region": "global",
+      "publishedAt": "2026-11-30T19:48:14.000Z",
+      "summary": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk. If approved, construction would begin on the Norwich Apex datacentre in autumn 202"
     },
     {
       "id": "e8fb1d90fc7ca5a2",
@@ -102,46 +530,6 @@
       "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad."
     },
     {
-      "id": "d664eecf1442d6ef",
-      "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-      "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "war_conflict",
-      "region": "global",
-      "publishedAt": "2026-11-30T19:27:23.000Z",
-      "summary": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region."
-    },
-    {
-      "id": "6b5de22f680f1ae2",
-      "title": "What Spain's election means for Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world_politics",
-      "region": "europe",
-      "publishedAt": "2026-11-30T19:23:04.000Z",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
-    },
-    {
-      "id": "aa9a5dfa30b693e4",
-      "title": "My favorite Govee lamps are more than 30 percent off today",
-      "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
-      "source": "The Verge",
-      "category": "creativity_arts",
-      "region": "global",
-      "publishedAt": "2026-11-30T19:15:00.000Z",
-      "summary": "If you’re looking for a holiday gift or discounted smart lighting, Govee’s Table Lamp 2 is one of my favorite options, having received it myself once as a gift. And right now, Amazon, Target, and Govee are all selling it for $53.99 ($26 off) for Cyber Monday, which matches its best price to date. Govee’s larger Uplighter Floor Lamp is also on sale for $119.99 ($60 off) from the same retailers (Amazon, Walmart, and Go"
-    },
-    {
-      "id": "c20296aa03d411a8",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge",
-      "category": "ai_innovation",
-      "region": "americas",
-      "publishedAt": "2026-11-30T19:14:07.000Z",
-      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationship"
-    },
-    {
       "id": "5a901aad7d590a6c",
       "title": "The detonation of 10,000lbs of lead in Iowa reveals the rot in American politics | Francine Prose",
       "url": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
@@ -149,37 +537,7 @@
       "category": "economy_business",
       "region": "americas",
       "publishedAt": "2026-11-30T19:00:01.000Z",
-      "summary": "We’ve seen once again how little those currently in power consider the wellbeing and safety of Americans Any Republican who still wonders why they lost the midterm elections might consider what happened at 9am on 25 November, when the US army detonated 10,000lb of degraded lead azite stored at the Iowa army ammunition plant in rural south-eastern Iowa. The explosions sent a grey and white plume of smoke hundreds of f"
-    },
-    {
-      "id": "b7c10f829177d45f",
-      "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-      "source": "The Verge",
-      "category": "technology",
-      "region": "global",
-      "publishedAt": "2026-11-30T19:00:00.000Z",
-      "summary": "If you’re hoping to save some cash on a Nintendo Switch 2, you can still do so through Saturday, December 5th, giving you a few more days to take advantage of the excellent holiday promo. For a limited time, Nintendo has knocked $50 off one of its two current console bundles, temporarily rolling back the $50 price increase that went into effect in early September. Nintendo Switch 2 + Mario Kart World Bundle Where to "
-    },
-    {
-      "id": "5d29f7d4ca6ef776",
-      "title": "VAR-style manager challenges set for EFL Trophy trial",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "region": "global",
-      "publishedAt": "2026-11-30T18:59:27.000Z",
-      "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy."
-    },
-    {
-      "id": "7333dbc5f4a55ff8",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "source": "The Verge",
-      "category": "technology",
-      "region": "americas",
-      "publishedAt": "2026-11-30T18:50:02.000Z",
-      "summary": "During Cyber Monday you can get the award-winning Sony Bravia 8 II OLED for over 30% off. | Photo by John Higgins / The Verge Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time come for you? Cybe"
+      "summary": "We’ve seen once again how little those currently in power consider the wellbeing and safety of Americans Any Republican who still wonders why they lost the midterm elections might consider what happened at 9am on 25 November, when the US army detonated 10,000lb of degraded lead azide stored at the Iowa army ammunition plant in rural south-eastern Iowa. The explosions sent a grey and white plume of smoke hundreds of f"
     },
     {
       "id": "2dde212dd2be1770",
@@ -192,27 +550,6 @@
       "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly."
     },
     {
-      "id": "18fe07d06dea26c7",
-      "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
-      "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "war_conflict",
-      "region": "global",
-      "publishedAt": "2026-11-30T18:30:37.000Z",
-      "summary": "Bolivia's ⁠transport unions announce that the strike will be indefinite and ⁠nationwide."
-    },
-    {
-      "id": "cb1ce0cf6e491002",
-      "title": "oPt: الشمس ستواصل الإشراق",
-      "url": "https://reliefweb.int/report/occupied-palestinian-territory/alshms-stwasl-alashraq",
-      "source": "ReliefWeb",
-      "category": "disasters",
-      "region": "global",
-      "publishedAt": "2026-11-30T18:28:16.000Z",
-      "summary": "Country: occupied Palestinian territory Source: UN Development Programme Please refer to the attached files. كيف تساعد المساندة القانونية والنفسية والاجتماعية امرأة فلسطينية على استعادة صوتها ورسم ملامح مستقبلها. في إطار حملة الـ16 يوماً لمناهضة العنف ضد النساء والفتيات، التي تنطلق تحت شعار «وبعدين؟»، تسلط هذه القصة الضوء على ما يحدث بعد أن تتخذ المرأة قرار طلب المساعدة. وتجسد دعوة الحملة إلى تجاوز حدود التوعية والال",
-      "image": "https://reliefweb.int/attachments/1b3bab32-fb77-4c8a-a946-ad690b2a459b/%D8%A7%D9%84%D8%B4%D9%85%D8%B3%20%D8%B3%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A7%D9%84%D8%A5%D8%B4%D8%B1%D8%A7%D9%82-%20PCSSW.docx"
-    },
-    {
       "id": "834d09878d2b1684",
       "title": "DWP cyber attack likely carried out using AI, says Burnham",
       "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
@@ -223,54 +560,14 @@
       "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday."
     },
     {
-      "id": "a2bc310999ed52fd",
-      "title": "Meta glasses thief gave himself away by recording his own face, Canadian police say",
+      "id": "405e034bba3a4625",
+      "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
       "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
       "source": "The Guardian World",
       "category": "creativity_arts",
       "region": "americas",
       "publishedAt": "2026-11-30T18:21:19.000Z",
       "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong after he accidentally recorded a video of his own face. Authorities say a man walked into an eyewear store in Innisfil, Ontario, earlier in the month and asked staff if he could try on a pai"
-    },
-    {
-      "id": "3a1d18dbd51db5d8",
-      "title": "Anthropic delays AI model release to focus on safer technology",
-      "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "technology",
-      "region": "global",
-      "publishedAt": "2026-11-30T18:21:19.000Z",
-      "summary": "Anthropic advocates for regulations allowing the US government to halt development of overly powerful AI models."
-    },
-    {
-      "id": "3c424cc4eb99f69b",
-      "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "war_conflict",
-      "region": "europe",
-      "publishedAt": "2026-11-30T18:19:46.000Z",
-      "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel."
-    },
-    {
-      "id": "e2a1ae36bd0aee9a",
-      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
-      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "war_conflict",
-      "region": "middle_east",
-      "publishedAt": "2026-11-30T18:13:33.000Z",
-      "summary": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force."
-    },
-    {
-      "id": "e1aef856229b224a",
-      "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "region": "global",
-      "publishedAt": "2026-11-30T18:08:40.000Z",
-      "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body."
     },
     {
       "id": "13c80c4031b0048e",
@@ -283,57 +580,6 @@
       "summary": "The government has undertaken an initiative to transfer serious criminal cases such as murder, extortion, banditry, and robbery to Speedy Trial Tribunals for swift resolution. To this end, the cabinet… The post Government to Expedite Murder, Extortion Cases Through Speedy Trial Tribunals appeared first on Bangla Online News Portal."
     },
     {
-      "id": "d953e5d417cfa08a",
-      "title": "Rail services hit and roads closed by flooding as heavy rain sweeps in",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science & Environment",
-      "category": "weather_climate",
-      "region": "global",
-      "publishedAt": "2026-11-30T17:49:36.000Z",
-      "summary": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain."
-    },
-    {
-      "id": "abba03d2f27e748c",
-      "title": "One England player - who makes Opta's team of the autumn?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rev2dxkzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "region": "global",
-      "publishedAt": "2026-11-30T17:37:03.000Z",
-      "summary": "Throughout the autumn there were some incredible individual performances, and using the Opta Index we can identify which players really shone."
-    },
-    {
-      "id": "1e4593bdbafe40a3",
-      "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
-      "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
-      "source": "The Verge",
-      "category": "sports",
-      "region": "global",
-      "publishedAt": "2026-11-30T17:21:28.000Z",
-      "summary": "If you missed the slew of Apple deals available for Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend to recent releases. The Apple Watch Series 12 and touchscreen MacBook Pro, for example, are both still available at their "
-    },
-    {
-      "id": "a4f3f530af3f4784",
-      "title": "oPt: Gaza | UCPM and EU humanitarian aid response - DG ECHO Daily Map | 30/11/2026",
-      "url": "https://reliefweb.int/map/occupied-palestinian-territory/gaza-ucpm-and-eu-humanitarian-aid-response-dg-echo-daily-map-30112026",
-      "source": "ReliefWeb",
-      "category": "disasters",
-      "region": "europe",
-      "publishedAt": "2026-11-30T17:17:21.000Z",
-      "summary": "Country: occupied Palestinian territory Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-      "image": "https://reliefweb.int/attachments/92454bac-abb5-5075-afc2-dc31b5896d2a/20261130_Gaza_UCPM_EU_humanitarian_aid_response_DM.pdf"
-    },
-    {
-      "id": "721082e3bfd1d0ee",
-      "title": "Littler draws Kist in World Championship first round",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cjqlq9kw1ydwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "region": "global",
-      "publishedAt": "2026-11-30T17:09:01.000Z",
-      "summary": "Luke Littler will again begin the defence of his World Championship crown against Dutchman Christian Kist."
-    },
-    {
       "id": "3a472efdfb8bad4e",
       "title": "US energy projects are getting dirtier as House considers fast-track approvals",
       "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
@@ -344,79 +590,6 @@
       "summary": "Bulk of projects awaiting grid connection are battery and solar – but planet-heating gas shows biggest recent growth The largest rollback of US environmental laws in a generation will, proponents argue, unleash a barrage of new clean power that has been stuck in regulatory delays. But recently the mix of upcoming energy projects has changed – by getting dirtier and worse for the environment. A contentious permitting "
     },
     {
-      "id": "c94fead6a73b2363",
-      "title": "Benue State, Nigeria Standard Operating Procedures For prevention of and response to Gender-Based Violence In Humanitarian and Development Operations",
-      "url": "https://reliefweb.int/report/nigeria/benue-state-nigeria-standard-operating-procedures-prevention-and-response-gender-based-violence-humanitarian-and-development-operations",
-      "source": "ReliefWeb",
-      "category": "disasters",
-      "region": "africa",
-      "publishedAt": "2026-11-30T16:40:33.000Z",
-      "summary": "Country: Nigeria Source: Gender Based Violence Area of Responsibility Please refer to the attached file.",
-      "image": "https://reliefweb.int/attachments/28c1de2f-01b1-44aa-ad4c-25ef786c9992/Benue%20GBV%20SOP%202026.pdf"
-    },
-    {
-      "id": "805048d84825e654",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "source": "BleepingComputer",
-      "category": "cybersecurity",
-      "region": "global",
-      "publishedAt": "2026-11-30T16:20:14.000Z",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]"
-    },
-    {
-      "id": "9b3cbee2c540a243",
-      "title": "Nigeria: Report on the 16 Days of Activism Against Gender-Based Violence 25th November – 10th December 2025",
-      "url": "https://reliefweb.int/report/nigeria/report-16-days-activism-against-gender-based-violence-25th-november-10th-december-2025",
-      "source": "ReliefWeb",
-      "category": "disasters",
-      "region": "africa",
-      "publishedAt": "2026-11-30T16:06:58.000Z",
-      "summary": "Country: Nigeria Source: Gender Based Violence Area of Responsibility Please refer to the attached file.",
-      "image": "https://reliefweb.int/attachments/b0dbab67-4f25-44ef-bd38-4e3a9fa26712/2025%2016DoA%20Consolidated%20Report.docx"
-    },
-    {
-      "id": "af8d9a8c84684bb0",
-      "title": "Some Scots in higher council tax bands to get £100 energy payment",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "environment",
-      "region": "global",
-      "publishedAt": "2026-11-30T16:04:08.000Z",
-      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says."
-    },
-    {
-      "id": "29d1d7987cc7a5dc",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "creativity_arts",
-      "region": "europe",
-      "publishedAt": "2026-11-30T15:46:43.000Z",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
-    },
-    {
-      "id": "cab4961b811ea270",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world_politics",
-      "region": "global",
-      "publishedAt": "2026-11-30T15:42:06.000Z",
-      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign."
-    },
-    {
-      "id": "45e72fa642d9572a",
-      "title": "Briefing Note based on the August 20 United Nations Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator (ERC) and Humanitarian Coordinator (HC) in Ukraine meeting on Women's Rights Organizations, Kyiv, 2026",
-      "url": "https://reliefweb.int/report/ukraine/briefing-note-based-august-20-united-nations-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-erc-and-humanitarian-coordinator-hc-ukraine-meeting-womens-rights-organizations-kyiv-2026",
-      "source": "ReliefWeb",
-      "category": "disasters",
-      "region": "europe",
-      "publishedAt": "2026-11-30T15:21:39.000Z",
-      "summary": "Country: Ukraine Source: Ukraine Gender in Humanitarian Action Working Group Please refer to the attached file. During his trip to Ukraine, UN Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator Tom Fletcher requested to meet with Ukrainian women’s rights organizations and organizations working on gender-responsive humanitarian assistance to understand the impacts of recent funding cuts ",
-      "image": "https://reliefweb.int/attachments/fbeed2fb-2c4f-47ff-8361-ec5a3ced193c/ERC%20meeting%20with%20WLOs%20key%20talking%20points.pdf"
-    },
-    {
       "id": "6e856314719e6357",
       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
@@ -425,27 +598,6 @@
       "region": "global",
       "publishedAt": "2026-11-30T15:11:54.000Z",
       "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
-    },
-    {
-      "id": "2b88a6d0a2c70542",
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "source": "The Guardian World",
-      "category": "diplomacy",
-      "region": "asia_pacific",
-      "publishedAt": "2026-11-30T15:10:33.000Z",
-      "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agency said Kim’s trip to China would come “soon”, while China’s "
-    },
-    {
-      "id": "8c8e450a91e7adb6",
-      "title": "Brazil: Latin America & The Caribbean Weekly Situation Update as of 27 November 2026",
-      "url": "https://reliefweb.int/report/brazil/latin-america-caribbean-weekly-situation-update-27-november-2026",
-      "source": "ReliefWeb",
-      "category": "disasters",
-      "region": "americas",
-      "publishedAt": "2026-11-30T15:01:57.000Z",
-      "summary": "Countries: Brazil, Ecuador, Guatemala, Haiti, Honduras Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. KEY FIGURES 4.9M people require health assistance in Haiti in 2026 176K people could face emergency-level food insecurity in Guatemala 25K people affected by severe storms in Rio Grande do Sul, Brazil HAITI: VIOLENCE & HEALTH An estimated 4.9 million people in",
-      "image": "https://reliefweb.int/attachments/6c65853d-a630-4666-bb40-fdd41b0c204b/2026-11-27%20Weekly%20Situation%20Update%20%28as%20of%2027%20November%29.pdf"
     },
     {
       "id": "4ecbcbfec5352ee3",
@@ -468,17 +620,6 @@
       "summary": "The Cabinet has finalized the new schedule for government offices. Government offices will operate from 9 AM to 5 PM, effective from December 1 (Tuesday). Cabinet Secretary Nasimul Goni announced… The post Government Office Schedule Revised, Effective from Tomorrow appeared first on Bangla Online News Portal."
     },
     {
-      "id": "cd27f5493466156b",
-      "title": "Ukraine: Humanitarian Response and Funding Snapshot (October 2026) [EN/UK]",
-      "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-response-and-funding-snapshot-october-2026-enuk",
-      "source": "ReliefWeb",
-      "category": "disasters",
-      "region": "europe",
-      "publishedAt": "2026-11-30T13:44:38.000Z",
-      "summary": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "image": "https://reliefweb.int/attachments/3c7a1884-da48-48f9-8bd2-5ff267a88e8e/UKR%202026%20Humanitarian%20Response%20and%20Funding%20Snapshot_October.pdf"
-    },
-    {
       "id": "654f9f264dd8a848",
       "title": "Greater Zurich: A frontier lab for physical AI",
       "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
@@ -489,26 +630,6 @@
       "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…"
     },
     {
-      "id": "58ab9291b0e9d691",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world_politics",
-      "region": "americas",
-      "publishedAt": "2026-11-30T12:15:33.000Z",
-      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment."
-    },
-    {
-      "id": "9f4ffb4ee2fbf892",
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "war_conflict",
-      "region": "africa",
-      "publishedAt": "2026-11-30T12:09:09.000Z",
-      "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC."
-    },
-    {
       "id": "b2957caf08e89afe",
       "title": "‘I was considered a one-hit wonder’: Bruce Springsteen in the 70s – in pictures",
       "url": "https://www.theguardian.com/music/gallery/2026/nov/30/bruce-springsteen-e-street-band-photo-book",
@@ -516,17 +637,7 @@
       "category": "environment",
       "region": "global",
       "publishedAt": "2026-11-30T11:00:58.000Z",
-      "summary": "In 1978, Bruce Springsteen was at a crossroads. While his Born to Run album had made him a star overnight, he spent years in a bitter legal dispute with Mike Appel, his ex-manager and producer. Photographer Lynn Goldsmith’s new book Bruce Springsteen and the E Street Band: Darkness On the Edge of Town, out now via Taschen, captures the energy of the singer and his band as they set out on a 115-date tour. As Springste"
-    },
-    {
-      "id": "ed0847377f004675",
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "creativity_arts",
-      "region": "global",
-      "publishedAt": "2026-11-30T10:37:42.000Z",
-      "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time."
+      "summary": "In 1978, Bruce Springsteen was at a crossroads. While his Born to Run album had made him a star overnight, he spent years in a bitter legal dispute with Mike Appel, his ex-manager and producer. Photographer Lynn Goldsmith’s new book Bruce Springsteen and the E Street Band: Darkness on the Edge of Town, out now via Taschen, captures the energy of the singer and his band as they set out on a 115-date tour. As Springste"
     },
     {
       "id": "cd2dbb6366b03580",
@@ -559,26 +670,6 @@
       "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
     },
     {
-      "id": "fb0a977ed2857ff0",
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world_politics",
-      "region": "asia_pacific",
-      "publishedAt": "2026-11-30T10:07:27.000Z",
-      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map."
-    },
-    {
-      "id": "f435966d6a8f1a48",
-      "title": "Kim Jong Un to visit China, says state media",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world_politics",
-      "region": "asia_pacific",
-      "publishedAt": "2026-11-30T09:53:36.000Z",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
-    },
-    {
       "id": "a1d986c8791e0f3c",
       "title": "Prime Minister Directs Commercialization of Indigenous Research Technology",
       "url": "https://www.bd24live.com/prime-minister-directs-commercialization-of-indigenous-research-technology/",
@@ -599,34 +690,14 @@
       "summary": "The Speaker of the Jatiya Sangsad, Major (Retd) Hafiz Uddin Ahmad Bir Bikram, has clarified his statement made during his visit to Pakistan regarding the role of neighbouring India in… The post Speaker: My Remarks on India’s Intentions Are Personal Opinion appeared first on Bangla Online News Portal."
     },
     {
-      "id": "79f64356de522e41",
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "sports",
-      "region": "global",
-      "publishedAt": "2026-11-30T06:29:34.000Z",
-      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old."
-    },
-    {
-      "id": "e7d52bfa4afd1e59",
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "region": "americas",
-      "publishedAt": "2026-11-30T06:28:29.000Z",
-      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal."
-    },
-    {
-      "id": "464f3c5695c2acf3",
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "economy_business",
-      "region": "global",
-      "publishedAt": "2026-11-30T06:07:45.000Z",
-      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say."
+      "id": "8c36bd8e93fc1b67",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "source": "The Guardian World",
+      "category": "war_conflict",
+      "region": "africa",
+      "publishedAt": "2026-11-30T05:00:30.000Z",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “ghost strikes” in Africa that is killing civilians with impunity. US Africa command (Africom) is working alongside its Gulf ally to conduct an expan"
     },
     {
       "id": "ae531b5db228d100",
@@ -659,26 +730,6 @@
       "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe."
     },
     {
-      "id": "5a5633d7182aa52c",
-      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "economy_business",
-      "region": "global",
-      "publishedAt": "2026-11-30T00:02:13.000Z",
-      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found."
-    },
-    {
-      "id": "720fa3fb9f1ba431",
-      "title": "Arsenal and Man City play out controversy-filled draw",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "region": "global",
-      "publishedAt": "2026-11-29T20:00:10.000Z",
-      "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions."
-    },
-    {
       "id": "f43f985059cb73d9",
       "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
       "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
@@ -709,26 +760,6 @@
       "summary": "The government has no apprehension regarding the overall law and order situation in the country. Home Minister Salahuddin Ahmed stated that there is no plan to deploy the army to… The post No plan to deploy army: Home Minister appeared first on Bangla Online News Portal."
     },
     {
-      "id": "87f652a61f044697",
-      "title": "Clash at Jajira End of Padma Bridge, Jubo League Worker Killed",
-      "url": "https://www.bd24live.com/clash-at-jajira-end-of-padma-bridge-jubo-league-worker-killed/",
-      "source": "BD24Live",
-      "category": "sports",
-      "region": "bangladesh",
-      "publishedAt": "2026-11-29T05:35:19.000Z",
-      "summary": "In Jajira, Shariatpur, at the southern end of the Padma Bridge, a Jubo League activist named Ibrahim Sepahi was killed in a clash between BNP activists and those from a… The post Clash at Jajira End of Padma Bridge, Jubo League Worker Killed appeared first on Bangla Online News Portal."
-    },
-    {
-      "id": "c6102601261489ee",
-      "title": "120 Platoons of BGB Deployed in Seven Districts, Another 4 Platoons Kept Ready",
-      "url": "https://www.bd24live.com/120-platoons-of-bgb-deployed-in-seven-districts-another-4-platoons-kept-ready/",
-      "source": "BD24Live",
-      "category": "world_politics",
-      "region": "bangladesh",
-      "publishedAt": "2026-11-29T05:05:11.000Z",
-      "summary": "120 platoons of Border Guard Bangladesh (BGB) have been deployed in seven districts of the country to control law and order and ensure public safety. Additionally, another 4 platoons of… The post 120 Platoons of BGB Deployed in Seven Districts, Another 4 Platoons Kept Ready appeared first on Bangla Online News Portal."
-    },
-    {
       "id": "f368043354679752",
       "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
       "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
@@ -747,16 +778,6 @@
       "region": "global",
       "publishedAt": "2026-11-28T19:54:16.000Z",
       "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
-    },
-    {
-      "id": "1a03b45b5128b9f7",
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "source": "The Guardian World",
-      "category": "economy_business",
-      "region": "middle_east",
-      "publishedAt": "2026-11-28T18:44:41.000Z",
-      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped a"
     },
     {
       "id": "1491dadfb775bfbe",
@@ -929,16 +950,6 @@
       "summary": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife."
     },
     {
-      "id": "2ec2a7809d5f4ec6",
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "region": "global",
-      "publishedAt": "2026-11-25T10:03:12.000Z",
-      "summary": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire."
-    },
-    {
       "id": "aa16c77ad64a274b",
       "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
       "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
@@ -957,16 +968,6 @@
       "region": "europe",
       "publishedAt": "2026-11-11T18:06:01.000Z",
       "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia."
-    },
-    {
-      "id": "7b52cc872b82842a",
-      "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-      "url": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-      "source": "Krebs on Security",
-      "category": "cybersecurity",
-      "region": "americas",
-      "publishedAt": "2026-10-19T13:48:56.000Z",
-      "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that"
     }
   ]
 }
