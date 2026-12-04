@@ -1,9 +1,6 @@
 name: Fetch news feed
 
 on:
-  schedule:
-    # Hourly — target freshness within ~1 hour
-    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -12,6 +9,7 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -36,6 +34,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No feed changes"
           else
-            git commit -m "chore: update hourly news feed"
+            git commit -m "chore: update news feed"
             git push
           fi
