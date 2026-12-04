@@ -1,6 +1,6 @@
 # GlobeBrief
 
-Frontend-only world news desk (React + Vite) hosted on **GitHub Pages**. An hourly **GitHub Action** fetches public RSS feeds into `public/data/news.json`. Manual **Refresh** archives the current Live batch into **Older News** (browser `localStorage`) and reloads the static feed; newly arrived stories get a **New** label.
+Frontend-only world news desk (React + Vite) hosted on **GitHub Pages**. The **Fetch news feed** GitHub Action updates `public/data/news.json` only when someone runs it manually (Actions → Run workflow, or **Refresh** on the site). It does not run on a schedule. Manual **Refresh** archives the current Live batch into **Older News** (browser `localStorage`) and reloads the static feed; newly arrived stories get a **New** label.
 
 ## Categories (v1)
 
@@ -51,7 +51,7 @@ Live site: **https://zabulanakakil.github.io/worldnews/**
    - **Source:** Deploy from a branch
    - **Branch:** `gh-pages` / `/ (root)`
 3. Do **not** serve from the `main` branch root — that exposes dev `index.html` instead of the built app.
-4. The `Fetch news feed` workflow runs hourly and updates `public/data/news.json` on `main`; push triggers a fresh deploy.
+4. The `Fetch news feed` workflow is manual only (`workflow_dispatch`). When a run commits `public/data/news.json` on `main`, that push triggers a fresh Pages deploy.
 
 Preview the production build locally:
 
